@@ -1,0 +1,19 @@
+|sdvig
+clock => qd~reg0.CLK
+clock => qc~reg0.CLK
+clock => qb~reg0.CLK
+clock => qa~reg0.CLK
+data_in[0] => qa.DATAB
+data_in[1] => qb.DATAB
+data_in[2] => qc.DATAB
+data_in[3] => qd.DATAB
+load => qa.OUTPUTSELECT
+load => qb.OUTPUTSELECT
+load => qc.OUTPUTSELECT
+load => qd.OUTPUTSELECT
+qa <= qa~reg0.DB_MAX_OUTPUT_PORT_TYPE
+qb <= qb~reg0.DB_MAX_OUTPUT_PORT_TYPE
+qc <= qc~reg0.DB_MAX_OUTPUT_PORT_TYPE
+qd <= qd~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

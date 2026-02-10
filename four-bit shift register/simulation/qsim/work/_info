@@ -1,0 +1,73 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/jazer/Downloads/sixthLab/simulation/qsim
+vhard_block
+Z1 !s110 1770753006
+!i10b 1
+!s100 ;EFQCOHTiY^MAc?F;_DBW3
+I3<;Zl[0lCVC3AEm7=Fjne3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1770753004
+Z4 8sdvig.vo
+Z5 Fsdvig.vo
+L0 380
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1770753006.000000
+Z8 !s107 sdvig.vo|
+Z9 !s90 -work|work|sdvig.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vsdvig
+R1
+!i10b 1
+!s100 eKZmHazI;6hbVf=`8FRP82
+I9_?GVK8Z6OWMgjO^M[bZW1
+R2
+R0
+R3
+R4
+R5
+L0 31
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vsdvig_vlg_vec_tst
+R1
+!i10b 1
+!s100 7VD4oQ>oc<RGX>7_h2;FS3
+IbSY_4G9nHo6=8E2_j1:P23
+R2
+R0
+w1770753003
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
